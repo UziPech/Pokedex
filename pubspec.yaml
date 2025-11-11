@@ -17,7 +17,7 @@ dependencies:
   flutter_bloc: ^9.1.1
   flutter_localizations:
     sdk: flutter
-  http: ^1.1.0
+  http: ^1.6.0
   intl: ^0.20.2
   stream_transform: ^2.0.0
 
